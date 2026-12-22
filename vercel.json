@@ -8,27 +8,7 @@
   },
   "rewrites": [
     {
-      "source": "/api/v1/openapi.json",
-      "destination": "/api/v1/openapi.json"
-    },
-    {
-      "source": "/api/v1/health",
-      "destination": "/api/v1/health"
-    },
-    {
-      "source": "/api/v1/files/upload",
-      "destination": "/api/v1/files/upload"
-    },
-    {
-      "source": "/api/v1/files/upload-multiple",
-      "destination": "/api/v1/files/upload-multiple"
-    },
-    {
-      "source": "/api/v1/files/presigned-url",
-      "destination": "/api/v1/files/presigned-url"
-    },
-    {
-      "source": "/api/v1/files/(.*)",
+      "source": "/api/v1/files/:key*",
       "destination": "/api/v1/files/[key]"
     }
   ]
