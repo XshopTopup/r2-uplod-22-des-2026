@@ -9,6 +9,26 @@
   ],
   "routes": [
     {
+      "src": "/api/v1/health",
+      "dest": "/api/v1/health.ts"
+    },
+    {
+      "src": "/api/v1/openapi.json",
+      "dest": "/api/v1/openapi.json.ts"
+    },
+    {
+      "src": "/api/v1/files/upload",
+      "dest": "/api/v1/files/upload.ts"
+    },
+    {
+      "src": "/api/v1/files/upload-multiple",
+      "dest": "/api/v1/files/upload-multiple.ts"
+    },
+    {
+      "src": "/api/v1/files/presigned-url",
+      "dest": "/api/v1/files/presigned-url.ts"
+    },
+    {
       "src": "/api/v1/files/(.*)",
       "dest": "/api/v1/files/[key].ts"
     }
